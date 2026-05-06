@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+public/build/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+bootstrap/cache/
+coverage/
+
+# Logs
+storage/logs/
+*.log
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Database dumps / local files
+*.sql
+*.sqlite
+*.sqlite3
+*.zip
+*.tar
+*.gz
+
+# Docker/local data
+docker-data/
